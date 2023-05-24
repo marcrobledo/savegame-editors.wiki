@@ -34,9 +34,20 @@ This feature may arrive in a future. For now, if you want to delete items, just 
 Added paraglider fabrics don't show up in dye shop menu
 -------------------------------------------------------
 This is a known issue.
+
 Looks like adding items isn't enough for the game to identify you got the fabrics legitly. Probably, the game requires some boolean flags that have not been found yet.
 
 Follow the discussion at [#215](https://github.com/marcrobledo/savegame-editors/issues/215).
+
+&nbsp;
+
+After changing my horse in the editor, the thumbnail in the stable still shows the old one
+-------------------------------------------------------------------------------------------------------------------------------------------
+This is a known issue.
+
+The game generates a thumbnail after being registered and, despite the horse changes correctly when you take it out, the thumbnail will still keep the original horse's. Can be fixed, but it's not a big priority right now.
+
+Follow the discussion at [#169](https://github.com/marcrobledo/savegame-editors/issues/169).
 
 &nbsp;
 
