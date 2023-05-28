@@ -63,4 +63,4 @@ Weapon/shield durability cannot get higher than its default values
 ------------------------------------------------------------------
 TOTK made some changes on how weapons work. 
 
-Durability limit can only be increased now to a higher value if you set the modifier to Durability Up, and create a virtually infinite weapon/bow/shield.
+Durability limit can only be increased now to a higher value if you set the modifier to Durability Up, and create a virtually infinite weapon/bow/shield. But sadly, it is impossible to combine it with another modifier like BOTW (without RAM cheats).
