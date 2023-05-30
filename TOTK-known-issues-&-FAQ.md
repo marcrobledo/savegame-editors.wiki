@@ -23,21 +23,23 @@ Make sure you are replacing the correct `progress.sav` file and not creating a `
 
 &nbsp;
 
-Please add an option to remove items
---------------------------------------
+Please add an option to remove armor and weapons
+------------------------------------------------
 Though it is not impossible to implement that, it's not a priority. Manipulating the item order could lead to undesired results in-game, so it would require some heavy testing.
 
-This feature may arrive in a future. For now, if you want to delete items, just set quantity to 1 in the editor then discard/use/consume it in-game.
+If you want to delete armor, sell them in-game. If you want to delete weapons, discard them in-game.
 
 &nbsp;
 
 Added paraglider fabrics don't show up in dye shop menu
 -------------------------------------------------------
-This is a known issue.
+~~This is a known issue.
 
 Looks like adding items isn't enough for the game to identify you got the fabrics legitly. Probably, the game requires some boolean flags that have not been found yet.
 
-Follow the discussion at [#215](https://github.com/marcrobledo/savegame-editors/issues/215).
+Follow the discussion at [#215](https://github.com/marcrobledo/savegame-editors/issues/215).~~
+
+The boolean flags are now set automatically when adding the paraglider fabrics in the editor.
 
 &nbsp;
 
