@@ -33,11 +33,11 @@ If you want to delete armor, sell them in-game. If you want to delete weapons, d
 
 Added paraglider fabrics don't show up in dye shop menu
 -------------------------------------------------------
-~~This is a known issue.
+~~This is a known issue.~~
 
-Looks like adding items isn't enough for the game to identify you got the fabrics legitly. Probably, the game requires some boolean flags that have not been found yet.
+~~Looks like adding items isn't enough for the game to identify you got the fabrics legitly. Probably, the game requires some boolean flags that have not been found yet.~~
 
-Follow the discussion at [#215](https://github.com/marcrobledo/savegame-editors/issues/215).~~
+~~Follow the discussion at [#215](https://github.com/marcrobledo/savegame-editors/issues/215).~~
 
 The boolean flags are now set automatically when adding the paraglider fabrics in the editor.
 
