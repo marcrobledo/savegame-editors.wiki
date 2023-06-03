@@ -7,7 +7,10 @@ Please read and check the common issues above before reporting an issue.
 
 Saving/loading is slow in emulators
 -----------------------------------
-If you are playing on an emulator and using the editor, please make sure the emulator is closed when you edit and that the editor is closed when you are playing. Also, make sure that you don't have a Windows explorer window open and the OS has writing permissions for the savegame file.
+If you are playing on an emulator and using the editor, please make sure that:
+- the emulator is closed when you edit
+- the editor is closed when you are playing
+- close any Windows explorer window when the emulator is running
 
 &nbsp;
 
